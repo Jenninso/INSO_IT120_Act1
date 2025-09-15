@@ -3,3 +3,7 @@ MiddleName: Paracuelles
 LastName: Inso
 Age: 25
 Birthdate: June 6, 2000
+Birth Place: Santiago
+Religion: BBC
+Father’s Name: Pablito
+Mother’s Name: Melibeth
