@@ -2,3 +2,5 @@ Elementary School: Santiago Central Elementary School
 Year Graduated: 2012-2013
 High School: Santiag National High
 Year Graduated: 2018-2019
+College: Caraga Satete University
+Program: BS Information Technology
